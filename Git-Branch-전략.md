@@ -13,4 +13,4 @@
 **운영** | `main`
 **베타** | `develop`
 **핫픽스 대응** | `hotfix`
-**롤백 대응** | 브랜치 마다 `merge` 전략 적용<br>- `develop` → `main` : merge commit 또는 rebase<br>&ensp;- merge commit: 내가 머지를 했다 기록을 남겨야 할 때(default)<br>&ensp;- rebase merge: 이외<br>- `feature` → `develop` : squash merge
+**롤백 대응** | 브랜치 마다 `merge` 전략 적용<br>- `develop` → `main` : merge commit 생성 또는 rebase<br>&ensp;- merge commit: 내가 머지를 했다 기록을 남겨야 할 때(default)<br>&ensp;- rebase merge: 이외<br>- `feature` → `develop` : squash merge
