@@ -5,7 +5,7 @@
 **main** | 운영 브랜치, 개발 서버에서 문제가 없을시 main 브랜치에 merge
 **develop** | 개발 브랜치, 개발한 기능을 dev 브랜치에 merge
 **feature** | dev 브랜치에서 기능 구현을 위해 생성하는 브랜치(issue별 생성), dev 브랜치에 merge 후 삭제
-**hotfix** | main 브랜치에서 급히 버그 픽스를 해야 할 때 생성하는 브랜치, main, dev 브랜치에 merge 후 삭제
+**hotfix** | main 브랜치에서 급히 버그 픽스를 해야 할 때 생성하는 브랜치, main & dev 브랜치에 merge 후 삭제
 
 ## 상황별 Branch 관리 규칙
 상황 | 브랜치
