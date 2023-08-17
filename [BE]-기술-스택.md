@@ -3,8 +3,8 @@
 - [Java 17](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-Java-17-%EC%82%AC%EC%9A%A9) 
 - [Spring boot 버전](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-Spring-boot-%EB%B2%84%EC%A0%84)
 
-- [CI CD 툴 선택 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EA%B3%A0-%EB%B0%B1%EC%97%94%EB%93%9C%EA%B0%80-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-CI-CD-%ED%88%B4)
 - [집고 CI/CD 파이프라인](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EC%82%AC%EC%9D%98%EA%B3%A0%EB%AF%BC-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+  - [CI CD 툴 선택 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EA%B3%A0-%EB%B0%B1%EC%97%94%EB%93%9C%EA%B0%80-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-CI-CD-%ED%88%B4)
 
 - [QueryDSL 선택 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-QueryDSL-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
 
