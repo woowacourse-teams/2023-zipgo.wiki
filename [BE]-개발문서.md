@@ -19,7 +19,7 @@ main, develop 브랜치에 push 또는 Pull Request Merged 등의 이벤트가 �
 3. 젠킨스의 Multibranch Pipeline이 develop과 main 브랜치를 분기
 4. 파이프라인 스크립트 실행
 5. 생성된 JAR 파일을 zipgo-prod 인스턴스로 복사
-6. zipgo-prod에서 해당 JAR 파일 실행
+6. zipgo-prod에서 배포 스크립트로 해당 JAR 파일 실행
 7. 배포 성공/실패 여부 슬랙 알림 전송
 
 ## 파이프라인 스크립트 살펴보기
@@ -116,4 +116,43 @@ pipeline {
 > 4-1. 운영 서버를 배포하는 브랜치인지 검증합니다.<br>
 > 4-2. 운영 서버를 배포합니다.
 
+## 배포 스크립트 살펴보기
+```shell
+#!/bin/sh
+PROJECT_NAME=zipgo-backend
+
+echo '> production 서버를 실행합니다'
+echo '> 현재 구동중인 애플리케이션 PID 확인'
+CURRENT_PID=$(sudo netstat -lntp | grep 8080 | awk '{print $7}' | cut -d'/' -f1)
+
+echo "현재 구동중인 애플리케이션 PID: $CURRENT_PID"
+
+if [ -z "$CURRENT_PID" ]; then
+    echo "> 현재 구동중인 애플리케이션이 없으므로 종료하지 않습니다."
+else
+    echo "> kill -15 $CURRENT_PID"
+    sudo kill -15 $CURRENT_PID
+    sleep 5
+    if ps -p $CURRENT_PID > /dev/null; then
+        echo "> 애플리케이션을 다시 종료합니다."
+        sudo kill -9 $CURRENT_PID
+    else
+        echo "> 프로세스 아이디 $CURRENT_PID 가 성공적으로 종료되었습니다."
+    fi
+fi
+
+sudo chmod +x ~/production/zipgo-backend-0.0.1-SNAPSHOT.jar
+sudo nohup java -jar \
+-Dspring.profiles.active=prod \
+-Dspring.config.import=file:/home/ubuntu/production/env.properties \
+~/production/zipgo-backend-0.0.1-SNAPSHOT.jar > ~/production/application.log 2>&1 &
+```
+
+### Stage View
 <img width="1722" alt="스크린샷 2023-08-17 11 20 11" src="https://github.com/woowacourse-teams/2023-zipgo/assets/94087228/a5ecea4d-2fbd-4057-9bde-6e9633d6ffee">
+
+### 파이프라인 성공 시 슬랙 알림
+<img width="485" alt="스크린샷 2023-08-17 11 54 33" src="https://github.com/woowacourse-teams/2023-zipgo/assets/94087228/f9a25daf-affb-4d21-848f-9caaae24d471">
+
+### 파이프라인 실패 시 슬랙 알림
+<img width="403" alt="스크린샷 2023-08-17 11 57 14" src="https://github.com/woowacourse-teams/2023-zipgo/assets/94087228/8285dfb2-edc7-47e2-af8c-42fba7f64c93">
