@@ -9,3 +9,5 @@
 - [QueryDSL 선택 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-QueryDSL-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
 
 - [RestDocs 사용 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-API-%EB%AC%B8%EC%84%9C%ED%99%94-%ED%88%B4)
+
+- [로그/메트릭 모니터링 툴 선택과 그 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%EB%A1%9C%EA%B9%85,-%EB%A9%94%ED%8A%B8%EB%A6%AD-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
