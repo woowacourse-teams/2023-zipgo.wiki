@@ -167,8 +167,8 @@ interface GetSomethingRes {
 
 - TS 컴파일을 위해 어떤 loader를 사용하고 있는지와 선택 이유
     - 참고) **babel-loader**, ts-loader, esbuild-loader
-    - `**@babel/preset-typescript**` : ts-loader 없이 typescript 트랜스파일링 가능
-    - `**ForkTsCheckerWebpackPlugin**`: 빌드 과정에서 type 체크 가능(ts-loader 보다 뛰어난 속도)
+    - `@babel/preset-typescript` : ts-loader 없이 typescript 트랜스파일링 가능
+    - `ForkTsCheckerWebpackPlugin`: 빌드 과정에서 type 체크 가능(ts-loader 보다 뛰어난 속도)
 
 ### tsconfig
 
