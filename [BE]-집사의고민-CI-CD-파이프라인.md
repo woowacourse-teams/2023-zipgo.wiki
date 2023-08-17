@@ -1,15 +1,11 @@
 # CI/CD 파이프라인
 ### 자동화 툴 선택하기
-CI/CD 파이프라인을 구축하기 위해 **Jenkins**를 사용하였습니다. Github Action, Travis CI, Circle CI 등등 많은 자동화 툴 선택지가 있지만, 집사의고민팀이 Jenkins를 선택한 이유는 다음과 같습니다. 
+CI/CD 파이프라인을 구축하기 위해 **Jenkins**를 사용하였습니다. Github Action, Travis CI, Circle CI 등등 많은 자동화 툴 선택지가 있지만, 집사의고민팀은 Jenkins를 선택했습니다.
 
-1. 다른 파이프라인 툴에 비해서 자료와 문서가 많다.
-2. 개발자가 직접 설정하고 커스텀 할 수 있는 부분이 많다.
-3. 완전한 제어와 운용 비용이 들지 않는다.
-4. 외부 서비스에 의존하지 않게된다. 즉, 집사의고민 서비스가 서드파티 서비스에 의존하지 않게 된다.
+자세한 이유는 [이 문서](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EA%B3%A0-%EB%B0%B1%EC%97%94%EB%93%9C%EA%B0%80-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-CI-CD-%ED%88%B4)를 확인해주세요.
 
-main, develop 브랜치에 push 또는 Pull Request Merged 등의 이벤트가 발생하면 깃허브 웹 훅이 트리거를 발생시켜 젠킨스가 동작하는 구조입니다.
-
-젠킨스가 파이프라인 스크립트대로 실행 완료 후 배포스크립트를 실행하여 서버가 운영환경에서 정상적으로 서버가 동작하게 됩니다. 해당 파이프라인 스크립트는 groovy 문법으로 작성되어 있으며, 확장성이 뛰어납니다.
+집사의고민 파이프라인은 main, develop 브랜치에 push 또는 Pull Request Merged 등의 이벤트가 발생하면 깃허브 웹 훅이 트리거를 발생시켜 젠킨스가 동작하는 구조입니다.
+젠킨스가 파이프라인 스크립트대로 실행 완료 후 배포스크립트를 실행하여 서버가 운영환경에서 정상적으로 서버가 동작하게 됩니다.
 
 <img width="1728" alt="스크린샷 2023-08-17 11 18 42" src="https://github.com/woowacourse-teams/2023-zipgo/assets/94087228/f0c1499d-ef2f-44a8-947f-abf078ea612f">
 
