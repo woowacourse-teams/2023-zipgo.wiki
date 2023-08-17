@@ -13,6 +13,6 @@
   - 버튼: `<button type="button">` 혹은 `<role="button">`으로 역할에 맞는 기능 구현
 - 타겟 대상에 맞는 페이지 언어 설정: `<html lang="ko">`
 
-## ✨ 실행화면 예시
+## ✨ 스크린리더 실행화면
 https://github.com/woowacourse-teams/2023-zipgo/assets/24777828/78e5310a-bc04-413c-b803-1688ef186ebe
 
