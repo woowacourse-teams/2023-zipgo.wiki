@@ -80,7 +80,7 @@ public record CreateReviewRequest(
 
 ## Stream toList 메서드 지원
 ***
-Stream.toList() 기능은 JDK 16부터 공개되었습니다. 기존의 collect(Collectors.toList()). collect(Collectors.toList()) 문법을 toList() 메서드 하나로 줄여서 더 간결해집니다. 사용 예시는 다음과 같습니다.
+Stream.toList() 기능은 JDK 16부터 공개되었습니다. 기존의 collect(Collectors.toList()) 문법을 toList() 메서드 하나로 줄여서 더 간결해집니다. 사용 예시는 다음과 같습니다.
 
 ```java
 public record BreedsResponses(List<BreedsResponse> breeds) {
