@@ -7,3 +7,5 @@
 - [집고 CI/CD 파이프라인](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EC%82%AC%EC%9D%98%EA%B3%A0%EB%AF%BC-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 - [QueryDSL 선택 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-QueryDSL-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+
+- [RestDocs 사용 이유](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-API-%EB%AC%B8%EC%84%9C%ED%99%94-%ED%88%B4)
