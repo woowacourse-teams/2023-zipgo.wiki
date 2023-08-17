@@ -1,7 +1,7 @@
 # Java 17
 Java 17을 선택해야 하는 근거는 다양한 기술적, 생산적인 이유가 있습니다. 우선 자바 11과 17에서 제공하는 기능들은 다음과 같습니다.
 
-### JDK 17
+## JDK 17
 |Type|Features|Content|
 |:---:|:---|:---|
 |패키지|향상된 의사 난수 생성기|의사 난수 생성기(Pseudo-Random Number Generator)를 위한 새로운 인터페이스 타입과 구현을 제공|
@@ -118,4 +118,22 @@ public record BreedsResponses(List<BreedsResponse> breeds) {
 한가지 걸리는점은 collect(Collectors.toList())와 toList()의 반환 값 구현 방법이 다르다는 것인데, 전자는 수정이 가능하며, 후자는 수정이 불가능합니다.
 
 하지만 저희 팀에서는 persentation 레이어가 반환된 컬렉션에 대해서 값을 수정하지 않도록 논의가 이어졌기에, 기존의 collect(Collectors.toUnmodifiableList())를 대체할 수 있습니다.
+
+# Spring Boot 3.1.X
+***
+22년 11월에 Spring Boot 3.x버전이 공식적으로 릴리즈되었습니다. 집사의고민팀은 3.1.1버전을 사용하기로 했는데요, 그 근거와 이전 버전과 달라진 점, 그리고 기본적으로 사용할 때 유의 해야하는 요구사항이 무엇이 있는지 소개하겠습니다.
+
+## Deprecated 코드에서 -Werror 옵션 제거
+***
+gcc 옵션으로 사용하고 있는 Werror 옵션을 제거하는 것이 좋습니다. 기본적으로 C언어를 기반으로 만들어진 자바 코드의 특성상 프레임워크에서 요구하는 사항들이 C언어와 관련이 있습니다.
+
+## End of Support
+***
+
+![image](https://github.com/woowacourse-teams/2023-zipgo/assets/94087228/6dfea754-c8be-41a5-b145-f100da2c2886)
+
+
+위 사진을 보면 Spring Boot 2.x대의 가장 최신 버전인 Spring Boot 2.7버전대의 지원기간이 23년 11월 18일까지입니다. 당장 우아한테크코스를 수료하기 전에 Spring Boot에서 공식적으로 지원을 종료할 수도 있다는 이야기입니다.
+
+반면, 3.1 버전대의 경우 지원 기간이 2024년 5월 18일까지 지원합니다. 물론 3.2 버전대의 지원기간이 가장 길지만, 해당 버전이 정식 릴리즈되지 않았기 때문에 논외로 구분합니다.
 
