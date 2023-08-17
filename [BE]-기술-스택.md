@@ -254,28 +254,6 @@ public class PetFoodQueryRepositoryImpl implements PetFoodQueryRepository {
                 .fetch();
     }
 
-    @Override
-    public Long getCount(
-            List<String> brandsName,
-            List<String> standards,
-            List<String> primaryIngredientList,
-            List<String> functionalityList
-    ) {
-        return queryFactory
-                .select(petFood.id.countDistinct())
-                .from(petFood)
-                .join(petFood.brand, brand)
-                .join(petFood.petFoodPrimaryIngredients, petFoodPrimaryIngredient)
-                .join(petFood.petFoodFunctionalities, petFoodFunctionality)
-                .where(
-                        isContainBrand(brandsName),
-                        isMeetStandardCondition(standards),
-                        isContainPrimaryIngredients(primaryIngredientList),
-                        isContainFunctionalities(functionalityList)
-                )
-                .fetchOne();
-    }
-
     private BooleanExpression isLessThan(Long lastPetFoodId) {
         if (lastPetFoodId == null) {
             return null;
