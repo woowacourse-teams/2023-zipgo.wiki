@@ -132,6 +132,28 @@ JPA는 자바 진영에서 ORM 기술 표준으로 사용되는 인터페이스 
 ***
 JPA는 DDL, DML(query method 사용 시) 자동으로 생성해줍니다. 그래서 매우 간단한 메서드로도 해당 도메인의 CRUD가 모두 가능합니다. 또한 SQL을 작성하고 JDBC API를 사용하는 반복적인 일을 대신 처리해줍니다.
 
+```java
+@NoRepositoryBean
+public interface JpaRepository<T, ID> extends ListCrudRepository<T, ID>, ListPagingAndSortingRepository<T, ID>, QueryByExampleExecutor<T> {
+	void flush();
+	<S extends T> S saveAndFlush(S entity);
+	<S extends T> List<S> saveAllAndFlush(Iterable<S> entities);
+
+	void deleteAllInBatch(Iterable<T> entities);
+	void deleteAllByIdInBatch(Iterable<ID> ids);
+	void deleteAllInBatch();
+
+	T getReferenceById(ID id);
+
+	@Override
+	<S extends T> List<S> findAll(Example<S> example);
+	@Override
+	<S extends T> List<S> findAll(Example<S> example, Sort sort);
+        ...
+}
+
+```
+
 # Querydsl
 ***
 
