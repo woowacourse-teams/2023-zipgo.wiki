@@ -30,6 +30,7 @@ pipeline {
         gradle 'gradle'
     }
     stages {
+        // 1
         stage('checkout') {
             steps {
                 git branch: env.GIT_BRANCH,
@@ -38,6 +39,7 @@ pipeline {
             }
         }
 
+        // 2
         stage('build project') {
             steps {
                 dir('backend') {
@@ -46,10 +48,14 @@ pipeline {
             }
         }
 
+        // 3
         stage('deploy develop') {
+           
+            // 3-1
             when {
                 expression { env.GIT_BRANCH == 'develop' }
             }
+            // 3-2
             steps {
                 dir('backend') {
                     sshagent(credentials: ['prod_instance_key']) {
@@ -65,10 +71,15 @@ pipeline {
             }
         }
 
+        // 4
         stage('deploy production') {
+
+            // 4-1
             when {
                 expression { env.GIT_BRANCH == 'main' }
             }
+
+            // 4-2
             steps {
                 dir('backend') {
                     sshagent(credentials: ['prod_instance_key']) {
