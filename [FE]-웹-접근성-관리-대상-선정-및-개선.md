@@ -10,7 +10,7 @@
 - 시맨틱 태그 사용
   - 라디오 버튼: `<input type="radio" />` 혹은 `role="radio"`로 역할(**단일 선택**)에 맞는 기능 구현
   - 체크박스: `<input type="checkbox" />` 혹은 `role="checkbox`"로 역할(**다중 선택**)에 맞는 기능 구현
-  - 버튼: `<button type="button">` 혹은 `<role="button">`로 역할에 맞는 기능 구현
+  - 버튼: `<button type="button">` 혹은 `<role="button">`으로 역할에 맞는 기능 구현
 - 타겟 대상에 맞는 페이지 언어 설정: `<html lang="ko">`
 
 ### ✨ 실행화면 예시
