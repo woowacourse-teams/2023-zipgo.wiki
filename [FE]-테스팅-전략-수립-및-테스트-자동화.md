@@ -3,8 +3,8 @@
 ## ✨ 테스트 도구
 - Storybook
 ## ✨ 테스트 전략
-- 재사용할 수 있는 컴포넌트❓ Storybook을 통한 렌더링 테스트
-- 조건(사용자 인터랙션)에 따라 UI가 변경되는 컴포넌트❓ Storybook, RTL을 통한 사용자 인터랙션 테스트
+- 재사용할 수 있는 컴포넌트(ex. Button, Input): Storybook을 통한 렌더링 테스트
+- 조건(사용자 인터랙션)에 따라 UI가 변경되는 컴포넌트(ex. Form): Storybook, RTL을 통한 사용자 인터랙션 테스트
     - validation이 들어가는 부분
     - 사용자 인터랙션에 따라 UI가 변경되는 부분
 
