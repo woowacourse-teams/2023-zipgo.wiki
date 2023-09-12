@@ -1,4 +1,4 @@
-# CI/CD 파이프라인
+# 배포자동화 파이프라인
 ### 자동화 툴 선택하기
 CI/CD 파이프라인을 구축하기 위해 **Jenkins**를 사용하였습니다. Github Action, Travis CI, Circle CI 등등 많은 자동화 툴 선택지가 있지만, 집사의고민팀은 Jenkins를 선택했습니다.
 
