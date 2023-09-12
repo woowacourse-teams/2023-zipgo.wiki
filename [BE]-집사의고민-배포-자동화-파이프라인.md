@@ -1,6 +1,6 @@
-# 배포자동화 파이프라인
+# 배포 자동화 파이프라인
 ### 자동화 툴 선택하기
-CI/CD 파이프라인을 구축하기 위해 **Jenkins**를 사용하였습니다. Github Action, Travis CI, Circle CI 등등 많은 자동화 툴 선택지가 있지만, 집사의고민팀은 Jenkins를 선택했습니다.
+배포 자동화 파이프라인을 구축하기 위해 **Jenkins**를 사용하였습니다. Github Action, Travis CI, Circle CI 등등 많은 자동화 툴 선택지가 있지만, 집사의고민팀은 Jenkins를 선택했습니다.
 
 자세한 이유는 [이 문서](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A7%91%EA%B3%A0-%EB%B0%B1%EC%97%94%EB%93%9C%EA%B0%80-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-CI-CD-%ED%88%B4)를 확인해주세요.
 
