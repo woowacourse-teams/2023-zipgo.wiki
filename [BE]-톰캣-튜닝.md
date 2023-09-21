@@ -40,6 +40,7 @@ TPS는 93.2가 나왔습니다.
 TPS는 93.7이 나왔습니다.
 
 다음으로는 대기 큐의 사이즈를 조절해보겠습니다. (기본값은 100입니다)
+
 먼저, 대기 큐의 사이즈를 200으로 설정한 후, 테스트를 진행하였습니다
 <img width="1236" alt="image" src="https://github.com/woowacourse-teams/2023-zipgo/assets/73161212/9a293883-72e6-4b1c-b2fa-69a590bfc305">
 
@@ -51,6 +52,7 @@ TPS는 94.5가 나왔습니다.
 TPS는 94.1이 나왔습니다.
 
 다음으로는 톰캣 인스턴스가 처리할 수 있는 커넥션의 개수를 조절해보았습니다. (기본값은 8192입니다)
+
 먼저, 커넥션 수를 10,000으로 설정하였습니다
 <img width="1237" alt="image" src="https://github.com/woowacourse-teams/2023-zipgo/assets/73161212/c502f3ba-f2db-4ac9-84fd-69efd4eef4e5">
 
