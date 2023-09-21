@@ -8,7 +8,7 @@
 
 <img width="568" alt="image" src="https://github.com/woowacourse-teams/2023-zipgo/assets/73161212/64df5d9c-1c7b-4c15-9472-6b0b38f97c81">
 
-반올림하여 초당 0.1명의 사용자가 존재함을 알수 있습니다
+반올림 하여 초당 0.1명이 사용한다고 추론할 수 있습니다
 
 ## 실험 환경
 
