@@ -6,7 +6,7 @@
 
 펫프렌즈의 MAU는 약 25만명입니다.
 
-여기서, 1분당 실 사용자를 도출해보면,
+여기서, 초당 실 사용자를 도출해보면,
 
 <img width="568" alt="image" src="https://github.com/woowacourse-teams/2023-zipgo/assets/73161212/64df5d9c-1c7b-4c15-9472-6b0b38f97c81">
 
