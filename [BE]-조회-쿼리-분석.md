@@ -1,0 +1,1 @@
+[조회 쿼리 분석](https://www.notion.so/parkmuhyeun/1370d0d0d1914a8d969dee678c216e84?pvs=12)
