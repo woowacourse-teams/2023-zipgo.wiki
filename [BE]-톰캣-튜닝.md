@@ -8,8 +8,7 @@
 
 <img width="568" alt="image" src="https://github.com/woowacourse-teams/2023-zipgo/assets/73161212/64df5d9c-1c7b-4c15-9472-6b0b38f97c81">
 
-또한 선착순 기능과 같은 특정 시간에 트래픽이 몰릴법한 서비스도 아니고,
-입
+반올림하여 초당 0.1명의 사용자가 존재함을 알수 있습니다
 
 ## 실험 환경
 
