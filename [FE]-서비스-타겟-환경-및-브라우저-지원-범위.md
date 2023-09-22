@@ -9,6 +9,6 @@
 모바일에서 가장 많이 사용되는 브라우저 2가지 최우선 선정
 
 - Chrome 114 - 118
-- Safari 14.1 - 16.5
+- Safari 15.0 - 16.5
 
 [브라우저 지원 범위 확인](https://www.browserstack.com/)
