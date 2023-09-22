@@ -80,7 +80,7 @@ public class PetFoodQueryRepositoryImpl implements PetFoodQueryRepository {
             int size
     ) {
         return queryFactory
-                .selectDistinct(petFood)
+                .select(petFood)
                 .from(petFood)
                 .join(petFood.brand, brand)
                 .fetchJoin()
