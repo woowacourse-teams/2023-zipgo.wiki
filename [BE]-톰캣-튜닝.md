@@ -14,7 +14,7 @@
 
 ### 실험 환경
 
-- s/w: nGrinder
+- s/w: nGrinder 3.5.8
 - h/w: AWS EC2 t3.medium
 - 초당 접속 사용자(vUser): 100명
 - 대상 API: 반려동물 식품 조회 API
