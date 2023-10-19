@@ -37,4 +37,5 @@
 - [조회 쿼리 분석](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%EB%B6%84%EC%84%9D)
 - [톰캣 튜닝](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%ED%86%B0%EC%BA%A3-%ED%8A%9C%EB%8B%9D)
 - [무중단 배포](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
+- [HikariCP 설정 최적화](https://github.com/woowacourse-teams/2023-zipgo/wiki/HikariCP-%EC%84%A4%EC%A0%95-%EC%B5%9C%EC%A0%81%ED%99%94)
 
