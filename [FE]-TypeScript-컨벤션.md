@@ -115,7 +115,7 @@ const ref = useRef<number | null>(null) // RefObject ✅
 
 - import/export 방식
     - 타입스크립트와 별개로도 모듈 import/export 규칙 논의해보기
-- [[Type-Only Import and Exports](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-8.html#type-only-imports-and-export)](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-8.html#type-only-imports-and-export) 사용 여부? 🙆‍♂️
+- [Type-Only Import and Exports](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-8.html#type-only-imports-and-export) 사용 여부? 🙆‍♂️
     - 빌드 속도, 타입 안정성, 가독성 향상
 
 ```tsx
