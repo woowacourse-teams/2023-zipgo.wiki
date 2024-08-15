@@ -39,4 +39,4 @@
 - [무중단 배포](https://github.com/woowacourse-teams/2023-zipgo/wiki/%5BBE%5D-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
 - [HikariCP 설정 최적화](https://github.com/woowacourse-teams/2023-zipgo/wiki/HikariCP-%EC%84%A4%EC%A0%95-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [집고 사용자가 1000만 그 이상이라면](https://github.com/woowacourse-teams/2023-zipgo/wiki/%EC%A7%91%EA%B3%A0-%EC%82%AC%EC%9A%A9%EC%9E%90%EA%B0%80-1000%EB%A7%8C%EC%9D%B4-%EB%84%98%EB%8A%94%EB%8B%A4%EB%A9%B4%3F-%E2%80%90-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
-
+- [New infrastructure Design doc](https://github.com/woowacourse-teams/2023-zipgo/wiki/New-infrastructure-Design-doc)
